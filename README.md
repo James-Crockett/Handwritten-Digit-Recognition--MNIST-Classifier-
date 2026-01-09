@@ -1,12 +1,13 @@
 # Handwritten Digit Recognition with CNN (MNIST)
 
-A Deep Learning project that classifies handwritten digits (0-9) using the MNIST dataset. Built with **TensorFlow** and **Keras**, this Convolutional Neural Network (CNN) achieves **99.31% accuracy** on the test dataset.
+A Deep Learning project that classifies handwritten digits (0-9) using the MNIST dataset. Built a Convolutional Neural Network (CNN) with **TensorFlow** and **Keras**.
 
-![Confusion Matrix](consufion_matrix.png)
-*(Above: Confusion Matrix showing model predictions vs true labels)*
+> This is one of my old projects that I stumbled upon when I was cleaning for space. Thought it would be better if I upload it here.
+
 
 ## Project Overview
-The goal of this project is to build a robust classifier for the MNIST dataset. which consists of 60,000 training images and 10,000 testing images of handwritten digits. The model handles image preprocessing, feature extraction via convolution layers, and classification via dense layers.
+The goal of this project is to build a classifier for the MNIST dataset which consists of 60,000 training images and 10,000 testing images of handwritten digits. The model handles image preprocessing, feature extraction via convolution layers, and classification via dense layers.
+
 
 ## Technologies Used
 * Python 3.x
@@ -41,6 +42,11 @@ The model uses a Sequential CNN architecture designed to capture both broad shap
 | **Validation Loss** | 0.0307 |
 | **Test Accuracy** | **99.31%** |
 | **Test Loss** | 0.0206 |
+
+## Confusion Matrix
+
+<img width="778" height="659" alt="confusion_matrix" src="https://github.com/user-attachments/assets/713ffb4c-24ae-4514-b02e-6c80d2ba24d3" />
+*(Above: Confusion Matrix showing model predictions vs true labels)*
 
 ## Resources
 
